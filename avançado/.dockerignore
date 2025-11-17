@@ -1,0 +1,15 @@
+# Arquivos gerados pelo programa
+emprestimos_sucesso.txt
+emprestimos_falha.txt
+
+# Arquivos compilados
+*.class
+
+# Arquivos de sistema
+.DS_Store
+Thumbs.db
+
+# IDEs
+.idea/
+.vscode/
+*.iml
