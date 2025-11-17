@@ -1,0 +1,6 @@
+Camiseta,50.00,2
+Calca,110.00,1
+Meia,15.00,5
+Camiseta,50.00,1
+Calca,110.00,2
+Meia,15.00,10
